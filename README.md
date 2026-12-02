@@ -9,6 +9,14 @@ For my MSc dissertation, I developed AUTI, a simulator for studying adaptive
 sensory interactions with synthetic personas. I’m interested in how people
 can guide these systems through their own feedback and preferences.
 
+## MSc dissertation
+
+### AUTI — A Co-Adaptive Intelligent Sensory Exposure Simulator for Synthetic ASD Personas
+
+When a sensory interaction becomes difficult, how should an adaptive system decide whether to offer support, reduce the challenge, or suggest another attempt? For my MSc dissertation at the University of Kent, I developed AUTI to investigate this question. I compared how different strategies responded to synthetic personas with different sensory profiles and examined how those choices affected simulated distress and task completion.
+
+**Code availability:** The source repository is private while I prepare this work for publication.
+
 ## Selected projects
 
 ### [TurtleBot3 Path Planning](https://github.com/Samia804/turtlebot3-astar-path-planning)
