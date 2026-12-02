@@ -26,6 +26,6 @@ above Kent showed closer alignment with their universities on both measures.
 
 I explored 21,525 loan-applicant records to see how individual characteristics related to repayment difficulties. I used group medians to fill missing income and employment values for 2,174 applicants. Age had the strongest linear association with repayment difficulties among the numeric features I examined, though the correlation was weak (r = −0.070).
 
-### [Customer Data Regression](https://github.com/Samia804/customer-churn-regression)
+### [Predicting Total Charges for Telecom Customers](https://github.com/Samia804/customer-churn-regression)
 
-A Jupyter notebook exploring regression with customer data.
+Can a machine learning model estimate a customer’s total charges more accurately than multiplying their tenure by their monthly bill? I compared that simple formula and a linear regression baseline with a tuned decision tree and a Keras neural network. The models used billing and account details, including contract type, payment method, and churn status. I used five-fold cross-validation during development and evaluated the final predictions on a held-out test set, measuring errors in dollars.
