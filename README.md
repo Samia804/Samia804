@@ -37,3 +37,15 @@ I explored 21,525 loan-applicant records to see how individual characteristics r
 ### [Predicting Total Charges for Telecom Customers](https://github.com/Samia804/customer-churn-regression)
 
 Can a machine learning model estimate a customer’s total charges more accurately than multiplying their tenure by their monthly bill? I compared that simple formula and a linear regression baseline with a tuned decision tree and a Keras neural network. The models used billing and account details, including contract type, payment method, and churn status. I used five-fold cross-validation during development and evaluated the final predictions on a held-out test set, measuring errors in dollars.
+
+# Excursions — Travel Planning Platform
+
+Excursions connects travelers with tour operators. Travelers can discover trips that match their preferences, send custom travel requests, and book and pay for tours. We built the platform as a four-person team for our undergraduate final-year project at Forman Christian College (2024–2025).
+
+This repository contains the React frontend.
+
+## My contribution
+
+I helped build a working prototype of the AI travel assistant. It used LangChain and OpenAI GPT to turn travelers’ questions into database searches, with FastAPI and MongoDB supporting the backend.
+
+[Team repository](https://github.com/hayeder/Excursions) · [Backend repository](https://github.com/Samia804/excursion_backend)
